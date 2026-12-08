@@ -1,0 +1,9 @@
+{
+  "id": "interchat-verification",
+  "main": "net.azisaba.interchat.verificationserver.Main",
+  "name": "InterChat Verification Server",
+  "version": "@version@",
+  "description": "InterChat verification server",
+  "url": "https://github.com/AzisabaNetwork/InterChatVerification",
+  "authors": ["AzisabaNetwork"]
+}
