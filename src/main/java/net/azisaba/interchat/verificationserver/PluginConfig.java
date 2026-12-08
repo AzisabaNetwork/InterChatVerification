@@ -11,7 +11,7 @@ import java.nio.file.Path;
 public class PluginConfig {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 
-    String apiBaseUrl = "https://interchat.example.net/interchat/auth/v1";
+    String apiBaseUrl = "https://interchat-api.example.net";
     String clientKeyStore = "client.p12";
     String clientKeyStorePasswordEnv = "INTERCHAT_VERIFY_KEYSTORE_PASSWORD";
     String trustStore = "";
